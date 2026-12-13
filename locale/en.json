@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace installer sync",
+    "description": "Pack a workspace on computer A into one encrypted installer, copy it to computer B and install. Carries workspace files, sessions and result attachments; installation rebuilds the workspace and imports sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}

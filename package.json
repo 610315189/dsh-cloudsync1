@@ -1,0 +1,22 @@
+{
+  "name": "@local/dsh-cloudsync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "On-demand encrypted export/import of DSH sessions between computers, with manual carry and conflict reporting.",
+  "engines": { "dsh": "^0.3.0-rc.1" },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "src/*.js",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg"
+  ],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

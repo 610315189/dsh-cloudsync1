@@ -1,0 +1,16 @@
+- insert:
+    - id: cloudsync
+      name: '@local/dsh-cloudsync'
+      config:
+        sharedDir: 'C:/Users/admin/OneDrive/dsh-cloudsync'
+        bundleDir: 'F:/DSH数据/dsh-cloudsync-packets'
+        installRoot: 'C:/Users/admin/DSH工作区'
+        maxPackageBytes: 2147483648
+        passphraseFile: 'C:/Users/admin/.dsh-cloudsync-passphrase'
+        passphraseEnv: DSH_CLOUDSYNC_PASSPHRASE
+        includeAttachments: true
+        pathMap:
+          - local: 'F:/DSH数据'
+            canonical: 'workspace/dsh-data'
+            label: '主工作区'
+        sessionFilter: []
